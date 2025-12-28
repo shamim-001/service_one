@@ -1,6 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card"
 import PageSection from "@/components/PageSection"
 import SectionTitle from "@/components/SectionTitle"
+import HubSpotForm from "@/components/HubSpotForm"
 import type { Metadata } from "next"
 
 export const metadata: Metadata = {
@@ -60,13 +61,11 @@ export default function ContactPage() {
             <CardContent className="p-8">
               <h3 className="mb-4 text-2xl font-semibold text-[#0B1120]">Send us a message</h3>
 
-              <div className="rounded-lg bg-[#F3F4F6] p-6">
-                <div id="hubspot-form-root">
-                  <script src="https://js-na2.hsforms.net/forms/embed/244715104.js" defer></script>
-                  <div className="hs-form-frame" data-region="na2" data-form-id="58258b40-43fe-4c3f-a353-de524012c9a4" data-portal-id="244715104"></div>
-
-                </div>
-              </div>
+              <HubSpotForm
+                region="na2"
+                portalId="244715104"
+                formId="58258b40-43fe-4c3f-a353-de524012c9a4"
+              />
             </CardContent>
           </Card>
         </div>
