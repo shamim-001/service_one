@@ -54,53 +54,19 @@ export default function ContactPage() {
         </div>
       </PageSection>
 
-      {/* HubSpot Form Section */}
       <PageSection className="bg-white">
         <div className="mx-auto max-w-3xl">
           <Card className="border-none shadow-sm">
             <CardContent className="p-8">
               <h3 className="mb-4 text-2xl font-semibold text-[#0B1120]">Send us a message</h3>
 
-              {/* HubSpot Form Placeholder */}
               <div className="rounded-lg bg-[#F3F4F6] p-6">
-                <p className="mb-4 text-sm text-[#6B7280]">HubSpot contact form will be embedded here.</p>
                 <div id="hubspot-form-root">
-                  {/* 
-                    DUMMY HUBSPOT EMBED CODE - REPLACE WITH REAL HUBSPOT EMBED
-                    
-                    To add your HubSpot form:
-                    1. Go to your HubSpot account and create a form
-                    2. Get the embed code from HubSpot
-                    3. Replace the commented code below with your real embed script
-                    
-                    Example HubSpot embed code format:
-                    <script
-                      type="text/javascript"
-                      id="hs-script-loader"
-                      async
-                      defer
-                      src="//js.hs-scripts.com/XXXXXXX.js"
-                    ></script>
-                    
-                    Or use the HubSpot form embed snippet:
-                    <script charset="utf-8" type="text/javascript" src="//js.hsforms.net/forms/embed/v2.js"></script>
-                    <script>
-                      hbspt.forms.create({
-                        region: "na1",
-                        portalId: "XXXXXXX",
-                        formId: "XXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX"
-                      });
-                    </script>
-                  */}
-                  <div className="flex items-center justify-center py-12">
-                    <p className="text-center text-[#6B7280]">Form placeholder - add your HubSpot embed code here</p>
-                  </div>
+                  <script src="https://js-na2.hsforms.net/forms/embed/244715104.js" defer></script>
+                  <div className="hs-form-frame" data-region="na2" data-form-id="58258b40-43fe-4c3f-a353-de524012c9a4" data-portal-id="244715104"></div>
+
                 </div>
               </div>
-
-              <p className="mt-4 text-xs text-[#6B7280]">
-                Note: Replace the placeholder above with your actual HubSpot form embed code.
-              </p>
             </CardContent>
           </Card>
         </div>
